@@ -147,10 +147,10 @@ function renderPost(data) {
     mainEntityOfPage: url,
     url,
     inLanguage: 'vi-VN',
-    author: { '@type': data.author ? 'Person' : 'Organization', name: data.author || 'HTX Daktri Khe Sanh' },
+    author: { '@type': data.author ? 'Person' : 'Organization', name: data.author || 'DAKTRI Khe Sanh' },
     publisher: {
       '@type': 'Organization',
-      name: 'HTX Daktri Khe Sanh',
+      name: 'DAKTRI Khe Sanh',
       logo: { '@type': 'ImageObject', url: DEFAULT_IMAGE },
     },
   };
@@ -158,7 +158,7 @@ function renderPost(data) {
   if (modified) ld.dateModified = modified.toISOString();
 
   const head = `
-  <title>${esc(data.title)} | Daktri Khe Sanh</title>
+  <title>${esc(data.title)} | DAKTRI Khe Sanh</title>
   <meta name="description" content="${esc(desc)}" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="${esc(url)}" />
@@ -210,7 +210,7 @@ function renderPost(data) {
 // Trang lỗi/404: vẫn giữ giao diện, để trình duyệt tự tải lại; báo Google không index
 function renderPostFallback(slug, { notFound }) {
   const head = `
-  <title>${notFound ? 'Không tìm thấy bài viết' : 'Bài viết'} | Daktri Khe Sanh</title>
+  <title>${notFound ? 'Không tìm thấy bài viết' : 'Bài viết'} | DAKTRI Khe Sanh</title>
   <meta name="description" content="${esc(DEFAULT_DESC)}" />
   <meta name="robots" content="noindex, follow" />
   ${slug ? `<link rel="canonical" href="${esc(`${DOMAIN}/blog/${encodeURIComponent(slug)}`)}" />` : ''}
@@ -244,7 +244,7 @@ function renderList(result) {
     name: 'Blog Nông nghiệp tử tế — HTX Daktri Khe Sanh',
     url: `${DOMAIN}/blog`,
     inLanguage: 'vi-VN',
-    publisher: { '@type': 'Organization', name: 'HTX Daktri Khe Sanh' },
+    publisher: { '@type': 'Organization', name: 'DAKTRI Khe Sanh' },
     blogPost: blogs.filter(b => b.slug && b.title).map(b => ({
       '@type': 'BlogPosting',
       headline: b.title,
@@ -279,7 +279,7 @@ function readArchiveIndex() {
 
 const ARCHIVE_BAR = `
 <div style="position:sticky;top:0;z-index:1000;background:#1a2e1e;color:#faf7f0;font:500 14px/1.4 system-ui,sans-serif;padding:10px 16px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap">
-  <a href="/" style="color:#faf7f0;text-decoration:none;display:flex;align-items:center;gap:8px"><img src="/assets/images/brand/daktri-logo.png?v=2" alt="Logo HTX Daktri Khe Sanh" width="28" height="28" style="border-radius:50%;background:#fff">Daktri Khe Sanh</a>
+  <a href="/" style="color:#faf7f0;text-decoration:none;display:flex;align-items:center;gap:8px"><img src="/assets/images/brand/daktri-logo.png?v=2" alt="Logo DAKTRI Khe Sanh" width="28" height="28" style="border-radius:50%;background:#fff">DAKTRI Khe Sanh</a>
   <span style="display:flex;gap:16px;flex-wrap:wrap"><a href="/blog" style="color:#f5a623;text-decoration:none">← Tất cả bài viết</a><a href="/#products" style="color:#faf7f0;text-decoration:none">Sản phẩm</a><a href="tel:0941336669" style="color:#faf7f0;text-decoration:none">📞 0941 336 669</a></span>
 </div>`;
 
@@ -307,8 +307,8 @@ function renderArchivedPost(slug, override) {
     url,
     mainEntityOfPage: url,
     inLanguage: 'vi-VN',
-    author: { '@type': 'Organization', name: 'HTX Daktri Khe Sanh' },
-    publisher: { '@type': 'Organization', name: 'HTX Daktri Khe Sanh', logo: { '@type': 'ImageObject', url: DEFAULT_IMAGE } },
+    author: { '@type': 'Organization', name: 'DAKTRI Khe Sanh' },
+    publisher: { '@type': 'Organization', name: 'DAKTRI Khe Sanh', logo: { '@type': 'ImageObject', url: DEFAULT_IMAGE } },
     ...(published ? { datePublished: published.toISOString() } : {}),
   };
   const cover = override && override.cover_image;
@@ -325,7 +325,7 @@ function renderArchivedPost(slug, override) {
   <link rel="icon" href="/assets/images/brand/daktri-logo.png?v=2" type="image/png" />
   <meta property="og:type" content="article" />
   <meta property="og:locale" content="vi_VN" />
-  <meta property="og:site_name" content="HTX Daktri Khe Sanh" />
+  <meta property="og:site_name" content="DAKTRI Khe Sanh" />
   <meta property="og:title" content="${esc(meta.title)}" />
   <meta property="og:description" content="${esc(meta.excerpt)}" />
   <meta property="og:url" content="${esc(url)}" />

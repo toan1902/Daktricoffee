@@ -60,7 +60,7 @@ module.exports = async (req, res) => {
   const found = code ? lots.find(l => String(l.code).toUpperCase() === code) : null;
   const others = lots.filter(l => l !== found);
 
-  const title = found ? `Truy xuất lô ${found.code} | Daktri Khe Sanh` : 'Truy xuất nguồn gốc | Daktri Khe Sanh';
+  const title = found ? `Truy xuất lô ${found.code} | DAKTRI Khe Sanh` : 'Truy xuất nguồn gốc | DAKTRI Khe Sanh';
   let { head, foot } = readShell();
   head = head
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`)
