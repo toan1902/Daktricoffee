@@ -1,32 +1,62 @@
 [
  {
-  "name": "Liberica Honey Process",
-  "description": "Sơ chế honey giữ lại lớp mật quanh hạt, cho hương trái cây nhiệt đới đặc trưng và hậu vị ngọt sâu kéo dài.",
-  "tags": "Mít chín,Mật ong rừng,Ca cao",
+  "name": "Hồi Âm · Cà phê rang Liberica",
+  "description": "Giống cà phê quý hiếm từng bị lãng quên giữa sương mù Tây Trường Sơn, nay được đánh thức. Lên men tự nhiên, rang Light – Medium. Cung bậc đầu tiên, và là lý do DAKTRI tồn tại. Có dạng hạt hoặc bột.",
+  "tags": "Liberica Khe Sanh,Lên men tự nhiên,Rang Light – Medium",
   "category": "Signature",
+  "price": 189000,
+  "weight": 250,
+  "image_url": "/assets/images/products/ngu-am-hoi-am.webp",
+  "image_alt": "Túi cà phê rang Liberica Hồi Âm DAKTRI 250g"
+ },
+ {
+  "name": "Cao Âm · Cà phê rang Arabica",
+  "description": "Lớn lên nơi mây chạm đất, hạt chín chậm cho vị chua thanh và hương tinh tế. Sơ chế Honey, rang Medium. Dành cho những buổi sáng chậm rãi. Có dạng hạt hoặc bột.",
+  "tags": "Arabica,Sơ chế Honey,Rang Medium",
+  "category": "Ngũ Âm",
+  "price": 145000,
+  "weight": 250,
+  "image_url": "/assets/images/products/ngu-am-cao-am.webp",
+  "image_alt": "Túi cà phê rang Arabica Cao Âm DAKTRI 250g"
+ },
+ {
+  "name": "Đại Âm · Cà phê rang Robusta 250g",
+  "description": "Tiếng trầm vang của đại ngàn: mạnh mẽ, đầy đặn, vị đắng sâu và hậu vị chắc. Hợp với ly phin nhỏ giọt mỗi sáng. Có dạng hạt hoặc bột.",
+  "tags": "Robusta,Đậm đà,Hợp pha phin",
+  "category": "Ngũ Âm",
+  "price": 70000,
+  "weight": 250,
+  "image_url": "/assets/images/products/ngu-am-dai-am.webp",
+  "image_alt": "Túi cà phê rang Robusta Đại Âm DAKTRI"
+ },
+ {
+  "name": "Đại Âm · Cà phê rang Robusta 500g",
+  "description": "Tiếng trầm vang của đại ngàn: mạnh mẽ, đầy đặn, vị đắng sâu và hậu vị chắc. Hợp với ly phin nhỏ giọt mỗi sáng. Gói lớn 500g, có dạng hạt hoặc bột.",
+  "tags": "Robusta,Đậm đà,Hợp pha phin",
+  "category": "Ngũ Âm",
   "price": 140000,
-  "weight": 250,
-  "image_url": "/assets/images/products/liberica-honey-process.webp",
-  "image_alt": "Giàn phơi Honey Process của HTX Daktri Khe Sanh dưới biển hiệu thương hiệu — quả Liberica đã sát vỏ phơi cùng lớp mật"
- },
- {
-  "name": "Liberica Natural Process",
-  "description": "Phơi nguyên trái lên men chậm dưới nắng cao nguyên 20–30 ngày. Lớp mật quanh hạt lên men tự nhiên, tạo chiều sâu hương vị phức tạp — đậm đà, hậu vị dài, mang dấu ấn rượu vang nhẹ.",
-  "tags": "Lên men 20–30 ngày,Sầu riêng chín,Vang nhẹ,Đường nâu",
-  "category": "Mới",
-  "price": 150000,
-  "weight": 250,
-  "image_url": "/assets/images/products/liberica-natural-process.webp",
-  "image_alt": "Giàn phơi Natural lên men tại HTX Daktri Khe Sanh — quả Liberica nguyên trái đang trong giai đoạn lên men, màu chuyển từ đỏ tươi sang đỏ tím"
- },
- {
-  "name": "Liberica Daktri Khe Sanh",
-  "description": "Cà phê bột nguyên chất 100% Liberica, đóng gói thương hiệu HTX. Kèm phin truyền thống — pha là có ngay tách cà phê đậm vị quê hương.",
-  "tags": "Sô-cô-la đắng,Hạt dẻ rang,Khói nhẹ",
-  "category": "Bán chạy",
-  "price": 280000,
   "weight": 500,
-  "image_url": "/assets/images/products/liberica-daktri-khe-sanh.webp",
-  "image_alt": "Đại diện HTX Daktri Khe Sanh và khách hàng cầm túi cà phê bột Liberica thương hiệu cùng phin truyền thống"
+  "image_url": "/assets/images/products/ngu-am-dai-am.webp",
+  "image_alt": "Túi cà phê rang Robusta Đại Âm DAKTRI"
+ },
+ {
+  "name": "Hòa Âm · Cà phê hòa tan sấy lạnh",
+  "description": "Arabica và Robusta phối trộn, sấy lạnh để giữ trọn hương thơm. Không đường, không phụ gia, tan nhanh trong nước nóng hoặc lạnh.",
+  "tags": "Sấy lạnh,Không đường,Tan nhanh",
+  "category": "Ngũ Âm",
+  "price": 129000,
+  "weight": 50,
+  "image_url": "/assets/images/products/ngu-am-hoa-am.webp",
+  "image_alt": "Lọ cà phê hòa tan sấy lạnh Hòa Âm DAKTRI 50g"
+ },
+ {
+  "name": "Xuân Âm · Trà hoa cà phê",
+  "description": "Hoa cà phê chỉ nở vài ngày mỗi năm. Hái đúng mùa và chế biến thành trà: hương nhẹ, thanh và dịu ngọt.",
+  "tags": "Hoa cà phê,Hái đúng mùa,Thanh dịu",
+  "category": "Ngũ Âm",
+  "price": 149000,
+  "weight": 15,
+  "image_url": "/assets/images/products/ngu-am-xuan-am.webp",
+  "image_alt": "Nhãn trà hoa cà phê Xuân Âm DAKTRI 15g"
  }
 ]
